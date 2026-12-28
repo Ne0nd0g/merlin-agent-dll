@@ -6,9 +6,17 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## [Unreleased]
 
+### Changed
+
+- Require Go 1.27.5 and Merlin Agent v2.6.0 for updated transport handling and recovery behavior.
+
 ### Fixed
 
 - Compile the Makefile's `JA3` setting into the DLL; the value was accepted but never passed to the build.
+
+### Security
+
+- Remove the transitive go-jose/v3 dependency through Merlin Agent v2.6.0 and update its WinHTTP, HTTP, and compression dependencies.
 
 ## 2.3.3 - 2025-04-17
 
