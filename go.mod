@@ -3,7 +3,7 @@ module github.com/Ne0nd0g/merlin-agent-dll/v2
 go 1.27.5
 
 require (
-	github.com/Ne0nd0g/merlin-agent/v2 v2.6.0
+	github.com/Ne0nd0g/merlin-agent/v2 v2.7.0
 	github.com/google/uuid v1.6.0
 )
 
@@ -11,7 +11,7 @@ require (
 	github.com/Binject/debug v0.0.0-20260128230015-4e22595eaac6 // indirect
 	github.com/C-Sto/BananaPhone v0.0.0-20220220002628-6585e5913761 // indirect
 	github.com/Ne0nd0g/go-clr v1.0.4 // indirect
-	github.com/Ne0nd0g/merlin-message v1.4.0 // indirect
+	github.com/Ne0nd0g/merlin-message v1.5.0 // indirect
 	github.com/Ne0nd0g/npipe v1.1.1 // indirect
 	github.com/Ne0nd0g/winhttp v1.0.2 // indirect
 	github.com/andybalholm/brotli v1.2.7 // indirect

@@ -8,7 +8,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ### Changed
 
-- Require Go 1.27.5 and Merlin Agent v2.6.0 for updated transport handling and recovery behavior.
+- Require Go 1.27.5, Merlin Agent v2.7.0 and shared message v1.5.0 for the first compatible standalone file-transfer DLL release. The existing `/v2` module path is retained.
 
 ### Fixed
 
