@@ -5,10 +5,10 @@ github.com/C-Sto/BananaPhone v0.0.0-20220220002628-6585e5913761 h1:0144WWUvo86bV
 github.com/C-Sto/BananaPhone v0.0.0-20220220002628-6585e5913761/go.mod h1:QsEPWHZooj8uXL2YEdpQX+hDr00Plw7myenTiduBHRA=
 github.com/Ne0nd0g/go-clr v1.0.4 h1:NVs/wxUuo8DQZO1jY6T0bZGIqoRqOr4voAx+YQXqrDE=
 github.com/Ne0nd0g/go-clr v1.0.4/go.mod h1:vkwuMjmUqtXgZYoYr1kcNqRvE4yQYC9KGwQFhOr0aYc=
-github.com/Ne0nd0g/merlin-agent/v2 v2.6.0 h1:wfW7en8UwFTPEdXqdyVY0OQf8hVcbvuqdagcoKNnYlU=
-github.com/Ne0nd0g/merlin-agent/v2 v2.6.0/go.mod h1:7n84Q6wCA/8OnIdCrqX3aE26Ik77Z1twjfgmX2hJQEM=
-github.com/Ne0nd0g/merlin-message v1.4.0 h1:vva3J89ZoMv28LqZm5pHIWGH9IEpp0fXLGkG7EI8w0w=
-github.com/Ne0nd0g/merlin-message v1.4.0/go.mod h1:lGsAP7uYbC0AOmlVyi+ZtiAS1N57lqqqppgVRFvNgmA=
+github.com/Ne0nd0g/merlin-agent/v2 v2.7.0 h1:YfHYH64W7rVkaZZz4RkeUKzyrIrMJywRGRBz9D/0MAY=
+github.com/Ne0nd0g/merlin-agent/v2 v2.7.0/go.mod h1:R5gMfbBZE3qGYCzuCseuuyeXiak7XFwDymB0UyrwnMs=
+github.com/Ne0nd0g/merlin-message v1.5.0 h1:P+574SqAGi/Yh1iNsl9NsaI53nUjO8qgl7Odw/tZCuU=
+github.com/Ne0nd0g/merlin-message v1.5.0/go.mod h1:bIpzjwsc4hoy0TyIYOY4DlHbIcU+AwkVQp/MVBdj2tU=
 github.com/Ne0nd0g/npipe v1.1.1 h1:kAlWGT/O5q+5RlzsB/629Xvd2YWJUcp22RXMwRIWcFU=
 github.com/Ne0nd0g/npipe v1.1.1/go.mod h1:ul0D+vfZJ95/+/xwbzY5+clEUrRVuUcY8Sg0X3h99I4=
 github.com/Ne0nd0g/winhttp v1.0.2 h1:c/v4YeVUT1Sujf3Hy57AkitwhdAdYjM53AQgV8TggX4=
